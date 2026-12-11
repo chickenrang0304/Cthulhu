@@ -14,11 +14,35 @@ public class SanityBarUIManager : MonoBehaviour
 
     public void Applyvalue(float current, float max) // 현재 체력 UI 비율에 맞게 적용 (애니메이션 포함)
     {
+        if (!isActiveAndEnabled)
+        {
+            displayedValue = current;
+            displayedMax = max;
+            return;
+        }
+
         if (currentAnimation != null)
         {
             StopCoroutine(currentAnimation);
         }
         currentAnimation = StartCoroutine(AnimateGauge(displayedValue, current, max));
+    }
+
+    private void OnEnable()
+    {
+        if (HPBar != null && currentHPBar != null)
+        {
+            SetBarImmediate(displayedValue, displayedMax);
+        }
+    }
+
+    private void OnDisable()
+    {
+        if (currentAnimation != null)
+        {
+            StopCoroutine(currentAnimation);
+            currentAnimation = null;
+        }
     }
 
     private IEnumerator AnimateGauge(float from, float to, float max)
