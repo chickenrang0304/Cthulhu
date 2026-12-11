@@ -1,10 +1,22 @@
 fileFormatVersion: 2
-guid: ea9577427f042b240955bd924a7f0513
+guid: 8f0818284f06a6b4c839093dbeeaac58
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3280675819711922992
-    second: 2026-08-26_002052_0
+      213: -3377806210381873134
+    second: Niya_0
+  - first:
+      213: 4067314467701255998
+    second: Niya_1
+  - first:
+      213: -3979607514836389740
+    second: Niya_2
+  - first:
+      213: -7506550896696049891
+    second: Niya_3
+  - first:
+      213: 310515074035045646
+    second: Niya_4
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +49,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -126,13 +138,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 2026-08-26_002052_0
+      name: Niya_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1171
-        height: 748
+        x: 145
+        y: 101
+        width: 9
+        height: 8
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +153,96 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0338429b64d478d20800000000000000
-      internalID: 3280675819711922992
+      spriteID: 2108416e52f9f11d0800000000000000
+      internalID: -3377806210381873134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Niya_1
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 0
+        width: 90
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fe32575f0027830800000000000000
+      internalID: 4067314467701255998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Niya_2
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 0
+        width: 88
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490b3b4dc0895c8c0800000000000000
+      internalID: -3979607514836389740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Niya_3
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 0
+        width: 88
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1fba0a1bbf53d790800000000000000
+      internalID: -7506550896696049891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Niya_4
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 0
+        width: 223
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05534d80db2f4400800000000000000
+      internalID: 310515074035045646
       vertices: []
       indices: 
       edges: []
@@ -161,7 +261,11 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      2026-08-26_002052_0: 3280675819711922992
+      Niya_0: -3377806210381873134
+      Niya_1: 4067314467701255998
+      Niya_2: -3979607514836389740
+      Niya_3: -7506550896696049891
+      Niya_4: 310515074035045646
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,10 +1,19 @@
 fileFormatVersion: 2
-guid: 279bec59710265d43b749825c50523f2
+guid: 8c87ba0adcf72ac40bdc1c2d7b67991a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1255608157153612528
-    second: NormalEnding_0
+      213: 6206200324455089729
+    second: shubni_0
+  - first:
+      213: -3060417185331554034
+    second: shubni_1
+  - first:
+      213: 3644681868435126576
+    second: shubni_2
+  - first:
+      213: -5035395233341245864
+    second: shubni_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +46,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -126,13 +135,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: NormalEnding_0
+      name: shubni_0
       rect:
         serializedVersion: 2
-        x: 279
-        y: 199
-        width: 250
-        height: 203
+        x: 145
+        y: 0
+        width: 103
+        height: 135
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +150,74 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0f2593867f0dc6110800000000000000
-      internalID: 1255608157153612528
+      spriteID: 1464f00305ad02650800000000000000
+      internalID: 6206200324455089729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shubni_1
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 0
+        width: 97
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09dfc3e8c63785d0800000000000000
+      internalID: -3060417185331554034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shubni_2
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 0
+        width: 97
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039f16759d2849230800000000000000
+      internalID: 3644681868435126576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shubni_3
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 0
+        width: 257
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856fff4c6beae1ab0800000000000000
+      internalID: -5035395233341245864
       vertices: []
       indices: 
       edges: []
@@ -161,7 +236,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      NormalEnding_0: 1255608157153612528
+      shubni_0: 6206200324455089729
+      shubni_1: -3060417185331554034
+      shubni_2: 3644681868435126576
+      shubni_3: -5035395233341245864
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
