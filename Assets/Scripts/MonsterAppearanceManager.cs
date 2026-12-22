@@ -3,25 +3,12 @@ using UnityEngine.InputSystem;
 using Yarn.Unity;
 
 // SAN 연동 필터(모에화/본모습)와 얀 스피너 표정 시스템을 하나로 통합한 컨트롤러.
-// 매 프레임 (현재 폼 x 현재 표정) 조합으로 스프라이트를 결정하기 때문에
-// Update()가 표정을 덮어쓰는 충돌이 발생하지 않는다.
+// 스프라이트는 CharacterData(SO)에서 가져오고,
+// 매 프레임 (현재 폼 x 현재 표정) 조합으로 무엇을 보여줄지 결정한다.
 public class MonsterAppearanceController : MonoBehaviour
 {
     [Header("비주얼")]
     [SerializeField] private SpriteRenderer spriteRenderer;
-
-    [Header("모에화 폼(필터 On) 표정별 스프라이트")]
-    [SerializeField] private Sprite normalDefault;
-    [SerializeField] private Sprite normalHappy;
-    [SerializeField] private Sprite normalSad;
-    [SerializeField] private Sprite normalAngry;
-
-    [Header("본모습 폼(필터 Off) 표정별 스프라이트")]
-    [Tooltip("본모습에서 표정 구분이 필요 없으면 4칸 모두 같은 스프라이트를 넣어도 된다")]
-    [SerializeField] private Sprite trueDefault;
-    [SerializeField] private Sprite trueHappy;
-    [SerializeField] private Sprite trueSad;
-    [SerializeField] private Sprite trueAngry;
 
     [Header("SAN 연동")]
     [SerializeField] private SanityManager sanityManager;
@@ -32,14 +19,15 @@ public class MonsterAppearanceController : MonoBehaviour
 
     public FilterOnOffUI FilterUI;
 
-    // 현재 표정 상태. Yarn 커맨드로 값이 바뀌고, Update()는 이 값을 "참고만" 한다.
-    // (덮어쓰지 않고 조합해서 그린다는 게 핵심)
+    // 현재 캐릭터의 데이터. DialogueSceneSetup이 SetCharacter()로 넣어준다.
+    private CharacterData characterData;
+
+    // 현재 표정 상태. Yarn 커맨드로 값이 바뀌고, Update()는 이 값을 참고만 한다.
     private string currentExpression = "default";
 
     private void OnEnable()
     {
-        // 표정 전환 커맨드 등록. 캐릭터가 한 명뿐이라 오브젝트 이름 없이
-        // <<expression happy>> 형태로 바로 호출 가능하게 함.
+        // <<expression happy>> 형태로 호출할 수 있게 커맨드 등록
         if (dialogueRunner != null)
         {
             dialogueRunner.AddCommandHandler<string>("expression", SetExpression);
@@ -54,6 +42,13 @@ public class MonsterAppearanceController : MonoBehaviour
         }
     }
 
+    // 표시할 캐릭터를 지정하는 함수
+    public void SetCharacter(CharacterData data)
+    {
+        characterData = data;
+        currentExpression = "default"; // 캐릭터가 바뀌면 표정도 기본으로 초기화
+    }
+
     private void Update()
     {
         if (FilterManager.Instance == null)
@@ -61,6 +56,7 @@ public class MonsterAppearanceController : MonoBehaviour
             return; // FilterManager가 아직 씬에 없으면 아무것도 안 함
         }
 
+        // Tab 키로 필터 전환
         if (!DialogueMenuPause.IsBlockingInput && Keyboard.current != null && Keyboard.current.tabKey.wasPressedThisFrame)
         {
             FilterManager.Instance.ToggleFilter();
@@ -68,28 +64,25 @@ public class MonsterAppearanceController : MonoBehaviour
 
         bool filterOn = FilterManager.Instance.FilterOn;
 
-        // 본모습일 때만 SAN 드레인 (원래 로직 유지)
+        // 본모습일 때만 SAN 드레인
         if (!filterOn)
         {
             sanityManager.DrainSanity(sanityDrainPerSecond * Time.deltaTime);
         }
 
-        // 매 프레임 (폼 x 표정) 조합으로 스프라이트를 다시 계산해서 적용.
-        // 이렇게 하면 Update가 계속 돌아도 currentExpression 값이 유지되는 한
-        // 표정이 기본으로 리셋되지 않는다.
+        // 현재 폼과 표정에 맞는 스프라이트 적용
         ApplySprite(filterOn);
 
         FilterUI.SetOnOff(filterOn);
     }
 
-    // 표정 이름을 받아서 상태만 갱신. 실제 스프라이트 적용은 Update()에서 매 프레임 처리.
+    // 표정 이름을 받아서 상태만 갱신. 실제 적용은 Update()에서 처리한다.
     private void SetExpression(string expressionName)
     {
         string normalized = expressionName.ToLower();
 
-        // 유효한 표정 이름인지 미리 검증 (오타 방지)
-        if (normalized != "happy" && normalized != "sad" &&
-            normalized != "angry" && normalized != "default")
+        // 유효한 표정 이름인지 검증 (오타 방지)
+        if (normalized != "happy" && normalized != "angry" && normalized != "default")
         {
             Debug.LogWarning($"[MonsterAppearanceController] 알 수 없는 표정 이름: {expressionName}");
             return;
@@ -98,9 +91,15 @@ public class MonsterAppearanceController : MonoBehaviour
         currentExpression = normalized;
     }
 
-    // 현재 폼(filterOn)과 현재 표정(currentExpression)을 조합해서 스프라이트를 결정하고 적용
+    // 현재 폼과 표정을 조합해서 SO에 있는 스프라이트를 적용
     private void ApplySprite(bool filterOn)
     {
+        // 아직 캐릭터가 지정되지 않았으면 아무것도 안 함
+        if (characterData == null)
+        {
+            return;
+        }
+
         Sprite target;
 
         if (filterOn)
@@ -108,10 +107,9 @@ public class MonsterAppearanceController : MonoBehaviour
             // 모에화 폼
             target = currentExpression switch
             {
-                "happy" => normalHappy,
-                "sad" => normalSad,
-                "angry" => normalAngry,
-                _ => normalDefault, // "default" 및 예외 케이스
+                "happy" => characterData.normalHappy,
+                "angry" => characterData.normalAngry,
+                _ => characterData.normalDefault,
             };
         }
         else
@@ -119,16 +117,12 @@ public class MonsterAppearanceController : MonoBehaviour
             // 본모습 폼
             target = currentExpression switch
             {
-                "happy" => trueHappy,
-                "sad" => trueSad,
-                "angry" => trueAngry,
-                _ => trueDefault,
+                "happy" => characterData.trueHappy,
+                "angry" => characterData.trueAngry,
+                _ => characterData.trueDefault,
             };
         }
 
-        // 매 프레임 같은 스프라이트를 재할당하는 게 걸린다면
-        // (참조 비교 후 다를 때만 할당하도록) 최적화 가능하지만,
-        // Sprite 재할당 자체는 가벼운 연산이라 지금은 그대로 둬도 무방하다.
         spriteRenderer.sprite = target;
     }
 }
