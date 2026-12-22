@@ -11,6 +11,9 @@ public sealed class InterviewDialogueLayout : MonoBehaviour
     private LinePresenter line;
     private RectTransform lineRect;
     private RectTransform canvasRect;
+    private panime report;
+    private (Vector2 Min, Vector2 Max, Vector2 Pivot, Vector2 Position, float WidthOffset) reportOpenRect;
+    private bool playerSpeaker;
     private GameObject continueIndicator;
     private readonly List<OptionsPresenter> optionsPresenters = new();
     private readonly Dictionary<OptionsPresenter, RectTransform> choiceContainers = new();
@@ -21,6 +24,9 @@ public sealed class InterviewDialogueLayout : MonoBehaviour
         line = presenter;
         lineRect = (RectTransform)line.transform;
         canvasRect = line.GetComponentInParent<Canvas>().rootCanvas.GetComponent<RectTransform>();
+        report = FindFirstObjectByType<panime>();
+        reportOpenRect = (lineRect.anchorMin, lineRect.anchorMax, lineRect.pivot,
+            lineRect.anchoredPosition, lineRect.sizeDelta.x);
 
         foreach (var layout in line.GetComponents<LayoutGroup>()) layout.enabled = false;
         var fitter = line.GetComponent<ContentSizeFitter>();
@@ -129,10 +135,14 @@ public sealed class InterviewDialogueLayout : MonoBehaviour
     private void RefreshLayout()
     {
         if (line == null || canvasRect == null) return;
-        float width = canvasRect.rect.width * 0.34f;
+        bool reportOpen = report != null && report.IsOpen;
+        PlaceDialogue(reportOpen);
+        float width = reportOpen ? lineRect.rect.width : canvasRect.rect.width * 0.34f;
+        float minimumHeight = reportOpen ? 190f : 288f;
         float preferred = line.lineText != null
-            ? line.lineText.GetPreferredValues(line.lineText.text, Mathf.Max(200, width - 64), Mathf.Infinity).y + 114 : 288;
-        lineRect.sizeDelta = new Vector2(width, Mathf.Min(Mathf.Max(288, preferred), canvasRect.rect.height * 0.7f));
+            ? line.lineText.GetPreferredValues(line.lineText.text, Mathf.Max(200, width - 64), Mathf.Infinity).y + 114 : minimumHeight;
+        float height = Mathf.Min(Mathf.Max(minimumHeight, preferred), canvasRect.rect.height * 0.7f);
+        lineRect.sizeDelta = new Vector2(reportOpen ? reportOpenRect.WidthOffset : width, height);
         foreach (var options in optionsPresenters)
         {
             if (options == null) continue;
@@ -160,11 +170,24 @@ public sealed class InterviewDialogueLayout : MonoBehaviour
     {
         if (lineRect == null) return;
         speaker = speaker?.Trim() ?? string.Empty;
-        bool player = speaker == "나" || speaker == "상담원" || speaker == "플레이어" ||
+        playerSpeaker = speaker == "나" || speaker == "상담원" || speaker == "플레이어" ||
             speaker == "주인공" || speaker == "담당관";
-        lineRect.anchorMin = lineRect.anchorMax = player ? new Vector2(0.06f, 0.08f) : new Vector2(0.94f, 0.86f);
-        lineRect.pivot = player ? Vector2.zero : Vector2.one;
-        lineRect.anchoredPosition = Vector2.zero;
+        PlaceDialogue(report != null && report.IsOpen);
+    }
+
+    private void PlaceDialogue(bool reportOpen)
+    {
+        var anchor = playerSpeaker ? new Vector2(0.06f, 0.08f) : new Vector2(0.94f, 0.86f);
+        var min = reportOpen ? reportOpenRect.Min : anchor;
+        var max = reportOpen ? reportOpenRect.Max : anchor;
+        var pivot = reportOpen ? reportOpenRect.Pivot : playerSpeaker ? Vector2.zero : Vector2.one;
+        if (lineRect.anchorMin == min && lineRect.anchorMax == max && lineRect.pivot == pivot) return;
+        lineRect.anchorMin = min;
+        lineRect.anchorMax = max;
+        lineRect.pivot = pivot;
+        lineRect.anchoredPosition = reportOpen ? reportOpenRect.Position : Vector2.zero;
+        if (reportOpen)
+            lineRect.sizeDelta = new Vector2(reportOpenRect.WidthOffset, lineRect.sizeDelta.y);
     }
 
     private static RectTransform UI(string name, Transform parent)

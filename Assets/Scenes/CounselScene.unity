@@ -4292,12 +4292,12 @@ RectTransform:
   m_GameObject: {fileID: 215810879}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.7, y: 0.7, z: 1}
+  m_LocalScale: {x: 0.85, y: 0.5751732, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1418136649}
   - {fileID: 1965339941}
-  m_Father: {fileID: 1655500820}
+  m_Father: {fileID: 6202700102}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -6893,7 +6893,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 319.20172}
+  m_AnchoredPosition: {x: 0, y: 0.00036621094}
   m_SizeDelta: {x: 17, y: 0}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &347703138
@@ -14241,6 +14241,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::panime
   popupPanel: {fileID: 1479960064}
   animator: {fileID: 1479960066}
+  reportImage: {fileID: 0}
 --- !u!114 &749449719
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15138,7 +15139,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: -0.000061035156, y: -35}
+  m_AnchoredPosition: {x: 0, y: -35}
   m_SizeDelta: {x: 650, y: 865}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &810433622
@@ -16526,7 +16527,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &872063171
 RectTransform:
   m_ObjectHideFlags: 0
@@ -21514,7 +21515,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1048734538
 RectTransform:
   m_ObjectHideFlags: 0
@@ -29228,7 +29229,7 @@ RectTransform:
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 810433621}
   m_Father: {fileID: 215810880}
@@ -33752,7 +33753,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1645843338
 RectTransform:
   m_ObjectHideFlags: 0
@@ -34059,7 +34060,7 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 215810880}
+  - {fileID: 6202700102}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -36891,8 +36892,8 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 825467708}
   m_HandleRect: {fileID: 825467707}
   m_Direction: 2
-  m_Value: 0.99999976
-  m_Size: 0.66012204
+  m_Value: 1.0000002
+  m_Size: 0.66012216
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -38593,6 +38594,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::panime
   popupPanel: {fileID: 215810879}
   animator: {fileID: 215810881}
+  reportImage: {fileID: 1418136649}
 --- !u!114 &1965339943
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -42388,6 +42390,42 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.ContentSizeFitter
   m_HorizontalFit: 0
   m_VerticalFit: 2
+--- !u!1 &6202700101
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6202700102}
+  m_Layer: 5
+  m_Name: Report Placement
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &6202700102
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6202700101}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1.4778157, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 215810880}
+  m_Father: {fileID: 1655500820}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 1, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: -1025.5, y: 318.09726}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1001 &2462215396123245619
 PrefabInstance:
   m_ObjectHideFlags: 0
