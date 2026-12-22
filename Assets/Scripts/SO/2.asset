@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a1be983bf51b0f4e8ca6d09591b44f1, type: 3}
+  m_Name: 2
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  characterName: "\uC288\uBE0C\uB2C8"
+  background: {fileID: -7009096800790047920, guid: 17ea6128744344c45811fd8449af7597, type: 3}
+  startNode: 
+  normalDefault: {fileID: -3060417185331554034, guid: 8c87ba0adcf72ac40bdc1c2d7b67991a, type: 3}
+  normalHappy: {fileID: 6206200324455089729, guid: 8c87ba0adcf72ac40bdc1c2d7b67991a, type: 3}
+  normalAngry: {fileID: 3644681868435126576, guid: 8c87ba0adcf72ac40bdc1c2d7b67991a, type: 3}
+  trueDefault: {fileID: -5035395233341245864, guid: 8c87ba0adcf72ac40bdc1c2d7b67991a, type: 3}
+  trueHappy: {fileID: -5035395233341245864, guid: 8c87ba0adcf72ac40bdc1c2d7b67991a, type: 3}
+  trueAngry: {fileID: -5035395233341245864, guid: 8c87ba0adcf72ac40bdc1c2d7b67991a, type: 3}
