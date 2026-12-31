@@ -138,138 +138,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-<<<<<<< HEAD
-      name: Niya_0
+      name: 
       rect:
         serializedVersion: 2
-        x: 145
-        y: 101
-        width: 9
-        height: 8
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2108416e52f9f11d0800000000000000
-      internalID: -3377806210381873134
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Niya_1
-      rect:
-        serializedVersion: 2
-        x: 145
+        x: 0
         y: 0
-        width: 97
-        height: 140
+        width: 0
+        height: 0
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-=======
-      name: Niya_1
-      rect:
-        serializedVersion: 2
-        x: 146
-        y: 2
-        width: 96
-        height: 140
-      alignment: 9
-      pivot: {x: 0.55, y: 0.4}
->>>>>>> b879fb781a93d5a0b19aeebbd58879d574562ff4
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e3fe32575f0027830800000000000000
-      internalID: 4067314467701255998
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Niya_2
-      rect:
-        serializedVersion: 2
-        x: 558
-        y: 2
-        width: 96
-        height: 140
-<<<<<<< HEAD
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-=======
-      alignment: 9
-      pivot: {x: 0.55, y: 0.4}
->>>>>>> b879fb781a93d5a0b19aeebbd58879d574562ff4
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 490b3b4dc0895c8c0800000000000000
-      internalID: -3979607514836389740
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Niya_3
-      rect:
-        serializedVersion: 2
-        x: 969
-        y: 0
-        width: 96
-        height: 140
-<<<<<<< HEAD
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-=======
-      alignment: 9
-      pivot: {x: 0.55, y: 0.4}
->>>>>>> b879fb781a93d5a0b19aeebbd58879d574562ff4
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d1fba0a1bbf53d790800000000000000
-      internalID: -7506550896696049891
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Niya_4
-      rect:
-        serializedVersion: 2
-        x: 1333
-        y: 0
-        width: 223
-        height: 176
-<<<<<<< HEAD
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-=======
-      alignment: 9
-      pivot: {x: 0.5, y: 0.4}
->>>>>>> b879fb781a93d5a0b19aeebbd58879d574562ff4
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e05534d80db2f4400800000000000000
-      internalID: 310515074035045646
+      spriteID: 5e97eb03825dee720800000000000000
+      internalID: 2877471580529523173
       vertices: []
       indices: 
       edges: []
@@ -278,11 +163,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-<<<<<<< HEAD
-    spriteID: 21c4f9303092f844c9f13ac19fc6e0e1
-=======
-    spriteID: 446e2a380e4693b419dd6bc66c756cfa
->>>>>>> b879fb781a93d5a0b19aeebbd58879d574562ff4
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -292,11 +173,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Niya_0: -3377806210381873134
-      Niya_1: 4067314467701255998
-      Niya_2: -3979607514836389740
-      Niya_3: -7506550896696049891
-      Niya_4: 310515074035045646
+      : 2877471580529523173
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

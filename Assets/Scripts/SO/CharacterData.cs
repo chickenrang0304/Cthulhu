@@ -1,4 +1,5 @@
 using UnityEngine;
+using Yarn.Unity;
 
 // 캐릭터 한 명의 대화 씬 설정을 담는 데이터
 [CreateAssetMenu(menuName = "VN/Character Data")]
@@ -9,6 +10,10 @@ public class CharacterData : ScriptableObject
     public Sprite background;     // 대화 씬 배경
     public string startNode;      // 시작할 Yarn 노드의 title
 
+
+    [Header("YarnSpinner")]
+    public YarnProject yarnProject;
+       
     [Header("모에화 폼(필터 On) 표정별 스프라이트")]
     public Sprite normalDefault;
     public Sprite normalHappy;
