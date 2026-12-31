@@ -1,22 +1,22 @@
 fileFormatVersion: 2
-guid: 8f0818284f06a6b4c839093dbeeaac58
+guid: 382685e94d7e57d41a2949ce45a76a58
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3377806210381873134
-    second: Niya_0
+      213: 5080046220146856660
+    second: Nya_0
   - first:
-      213: 4067314467701255998
-    second: Niya_1
+      213: 4774394742055719766
+    second: Nya_1
   - first:
-      213: -3979607514836389740
-    second: Niya_2
+      213: -8743422806522895459
+    second: Nya_2
   - first:
-      213: -7506550896696049891
-    second: Niya_3
+      213: 508393018627099782
+    second: Nya_3
   - first:
-      213: 310515074035045646
-    second: Niya_4
+      213: 6147012548874322517
+    second: Nya_4
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -108,53 +108,93 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: Android
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 
+      name: Nya_1
       rect:
         serializedVersion: 2
-        x: 0
+        x: 143
         y: 0
-        width: 0
-        height: 0
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 100
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5e97eb03825dee720800000000000000
-      internalID: 2877471580529523173
+      spriteID: 65359b9d8be024240800000000000000
+      internalID: 4774394742055719766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nya_2
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 0
+        width: 100
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d936728384f19a680800000000000000
+      internalID: -8743422806522895459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nya_3
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 0
+        width: 100
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c8e81c1cc2e0700800000000000000
+      internalID: 508393018627099782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nya_4
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 0
+        width: 223
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552c58d48539e4550800000000000000
+      internalID: 6147012548874322517
       vertices: []
       indices: 
       edges: []
@@ -163,7 +203,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: a948a75788527f7459e6c96328834b8d
     internalID: 0
     vertices: []
     indices: 
@@ -173,7 +213,11 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      : 2877471580529523173
+      Nya_0: 5080046220146856660
+      Nya_1: 4774394742055719766
+      Nya_2: -8743422806522895459
+      Nya_3: 508393018627099782
+      Nya_4: 6147012548874322517
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
