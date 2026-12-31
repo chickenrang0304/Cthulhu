@@ -15,9 +15,9 @@ MonoBehaviour:
   characterName: "\uB2C8\uC544"
   background: {fileID: 501238128666262091, guid: b6ac19ef40a392644a02bf3cc3c62514, type: 3}
   startNode: 
-  normalDefault: {fileID: -3979607514836389740, guid: 8f0818284f06a6b4c839093dbeeaac58, type: 3}
-  normalHappy: {fileID: 4067314467701255998, guid: 8f0818284f06a6b4c839093dbeeaac58, type: 3}
-  normalAngry: {fileID: -7506550896696049891, guid: 8f0818284f06a6b4c839093dbeeaac58, type: 3}
-  trueDefault: {fileID: 310515074035045646, guid: 8f0818284f06a6b4c839093dbeeaac58, type: 3}
-  trueHappy: {fileID: 310515074035045646, guid: 8f0818284f06a6b4c839093dbeeaac58, type: 3}
-  trueAngry: {fileID: 310515074035045646, guid: 8f0818284f06a6b4c839093dbeeaac58, type: 3}
+  normalDefault: {fileID: -8743422806522895459, guid: 382685e94d7e57d41a2949ce45a76a58, type: 3}
+  normalHappy: {fileID: 4774394742055719766, guid: 382685e94d7e57d41a2949ce45a76a58, type: 3}
+  normalAngry: {fileID: 508393018627099782, guid: 382685e94d7e57d41a2949ce45a76a58, type: 3}
+  trueDefault: {fileID: 6147012548874322517, guid: 382685e94d7e57d41a2949ce45a76a58, type: 3}
+  trueHappy: {fileID: 6147012548874322517, guid: 382685e94d7e57d41a2949ce45a76a58, type: 3}
+  trueAngry: {fileID: 6147012548874322517, guid: 382685e94d7e57d41a2949ce45a76a58, type: 3}
